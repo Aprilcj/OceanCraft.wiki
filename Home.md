@@ -1,44 +1,51 @@
 ## Game Design
 ### Objective
-[explain the goal of the game]
+This is an interesting shooting game in the ocean scene. A brave dolphin is fighting against amazing marine creatures in the deep ocean. It gains new abilities by beating down the monsters.
 
 ### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+* Generate monsters by configure files.
+* Hero increase score by shooting down the monsters.
+* Hero has to survive;
+* Equipments are generated randomly to power up the hero.
 
 ### Level Design
-[describe what a typical level or puzzle would look like]
-
+1. Boss: octopus, shoots; Equipments: Medication, new bullet shapes;
+2. Boss: swordfish, fast speed; Equipments: Medication, new bullet shapes, fast bullet;
+3. Boss: fugu, bigger damage; Equipments: Medication, new bullet shapes, fast bullet, bigger damage;
+4. Boss: sea snail, scattergun; Equipments: Medication, new bullet shapes, fast bullet, bigger damage，scattergun;
+5. Boss: turtle, reduce damage; Equipments: Medication, new bullet shapes, fast bullet, bigger damage，scattergun, reduce damage;
+6. Boss: shark, life steal; Equipments: Medication, new bullet shapes, fast bullet, bigger damage，scattergun, reduce damage, life steal;
+7. infinity
 
 ## Technical
 ### Scenes
-* [list the different scenes/screens used in the game]
+MainScene: scene for choose different levels.
+Gameplay: scene for game playing.
 
 ### Controls/Input
-[describe the control scheme used in the game]
+Hero moves following touch movement, response to whole screen 
+Single hand control
 
 ### Classes/CCBs
 * Scenes
-  * [list SpriteBuilder scenes used]
+  * [MainScene, Gameplay]
 * Nodes/Sprites
-  * [list SpriteBuilder nodes/sprites used]
+  * [Hero, life_indicator, explosion_ring, explosion_smoke, bullet1]
 
 
 ## MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
-### Week 1 (7/7 - 7/11/2014)
-* [goals for the week]
+### Week 1 (Mar 24 ~ Mar 31)
+* Design game model
 
-### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+### Week 2 (Apr 1 ~ Apr 8) 
+* playable build
 
-### Week 3 (7/21 - 7/25/2014)
-* [goals for the week]
+### Week 3 (Mar 24 ~ Mar 31)
+* add enemy model, bullet model, equipment model
+* implement collision mechanism
 
-### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
-* [goals for the week, should be finishing all core gameplay]
+### Week 4 (Apr 1 ~ Apr 8)
+* combine all the characters
+* begin level design
 
-### Week 5 (8/4 - 8/8/2014)
-* [goals for the week]
-
-### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
